@@ -131,19 +131,21 @@ fine("Non riesco a creare la cartella $uscita") unless -d $uscita;
 
 # Le foto di partenza che stanno fuori dalla cartella delle immagini si copiano in riferimenti/, così la galleria le
 # mostra accanto al risultato. Nella ricetta resta il nome con cui la galleria le trova.
-my $uscita_abs = abs_path($uscita);
+# I nomi delle foto arrivano come byte: anche la cartella va scritta così, altrimenti gli accenti si rovinano.
+my $uscita_b = encode('UTF-8', $uscita);
+my $uscita_abs = abs_path($uscita_b);
 for my $r (@rif_dati) {
     my $dir_rif = abs_path(dirname($r->{percorso})) // '';
     next if $dir_rif eq $uscita_abs;
-    make_path("$uscita/riferimenti") unless -d "$uscita/riferimenti";
+    make_path("$uscita_b/riferimenti") unless -d "$uscita_b/riferimenti";
     my ($radice, $est) = $r->{nome} =~ /^(.*?)(\.[^.]*)?$/;
     $est //= '';
     my $nome_rif = $r->{nome};
-    for (my $k = 2; -e "$uscita/riferimenti/$nome_rif"; $k++) {
-        last if -s "$uscita/riferimenti/$nome_rif" == length($r->{raw});   # stessa foto, già copiata
+    for (my $k = 2; -e "$uscita_b/riferimenti/$nome_rif"; $k++) {
+        last if -s "$uscita_b/riferimenti/$nome_rif" == length($r->{raw});   # stessa foto, già copiata
         $nome_rif = "$radice-$k$est";
     }
-    copy($r->{percorso}, "$uscita/riferimenti/$nome_rif") unless -e "$uscita/riferimenti/$nome_rif";
+    copy($r->{percorso}, "$uscita_b/riferimenti/$nome_rif") unless -e "$uscita_b/riferimenti/$nome_rif";
     $r->{nome} = "riferimenti/$nome_rif";
 }
 
@@ -405,7 +407,7 @@ sub spiega_errore {
         fine("La chiave non è valida (errore 401). Controlla di averla incollata per intero nel file .env, "
            . "senza spazi né virgolette, e che su $nomeserv non sia stata disattivata.$gia");
     }
-    if ($codice == 402 || ($codice == 429 && $msg =~ /quota|billing|credit|insufficient/i)) {
+    if ($codice == 402 || ($codice == 429 && $msg =~ /quota|billing|credit|insufficient|spend/i)) {
         fine("Il credito è finito (errore $codice). Su $nomeserv va ricaricato il credito, oppure il tetto di spesa della chiave è stato raggiunto.$dettaglio$gia");
     }
     if ($codice == 404 || ($codice == 400 && $msg =~ /model/i && $msg =~ /(valid|exist|found|support|access|unknown)/i)) {

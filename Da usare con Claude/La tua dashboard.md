@@ -1,8 +1,8 @@
 # La tua dashboard
 
-In lezione Paola ha aperto la giornata con una pagina sola, che rispondeva a una domanda: dove serve la mia attenzione oggi? Non l'ha riempita lei: Claude l'ha scritta leggendo i file del suo vault.
+Nei video Paola ha aperto la giornata con una pagina sola, che rispondeva a una domanda: dove serve la mia attenzione oggi? Non l'ha riempita lei: Claude l'ha scritta leggendo i file del suo vault.
 
-Qui ne fai una tua, per una cosa che ti serve. È l'ultimo pezzo dell'esercitazione della lezione, e lo puoi rifare quando vuoi, per altre domande.
+Qui ne fai una tua, per una cosa che ti serve. È l'ultimo pezzo dell'esercitazione del modulo, e lo puoi rifare quando vuoi, per altre domande.
 
 ## Cosa avrai alla fine
 
@@ -24,10 +24,10 @@ Non serve un vault pieno. Se i file sono pochi, Claude ti mostra quello che c'è
 
 ## Come si usa
 
-1. Questo file deve stare dentro il tuo vault, in `0-Inbox/`, con il resto della cartella della lezione.
+1. Questo file deve stare dentro il tuo vault, in `0-Inbox/`, con il resto della cartella del modulo.
 2. Apri nell'app una conversazione nuova nella cartella del vault e scrivi:
 
-> Leggi «La tua dashboard» nella cartella della lezione e guidami.
+> Leggi «La tua dashboard» nella cartella del Modulo 5 e guidami.
 
 Se sai già cosa vuoi, puoi andare dritto con questa frase, cambiando quello tra parentesi quadre:
 
@@ -67,10 +67,10 @@ Valgono insieme a quelle del `CLAUDE.md` del vault; se qualcosa è in conflitto,
 5. **La pagina.** Un file HTML solo, nella cartella principale del vault, con il nome `Dashboard - [argomento].html` (per esempio `Dashboard - clienti.html`). Dentro:
    - in cima la domanda e la risposta in una frase («In breve»), poi la data a cui sono fermi i dati;
    - le sezioni concordate; per «dove serve la mia attenzione» tre colonne: cosa scade nei prossimi sette giorni, cosa è fermo, cosa aspetta una risposta (da chi, da quando);
-   - date con il giorno della settimana («lunedì 16 novembre»), numeri con la loro fonte;
+   - date con il giorno della settimana («lunedì 9 marzo»), numeri con la loro fonte;
    - in fondo «Cosa manca o non torna nei file» e l'elenco dei file letti;
    - leggibile anche su uno schermo stretto. Se nel vault c'è un brand o uno stile (un file `brand-*.md`), proponi di usarlo per colori e caratteri.
-6. **I link a Obsidian.** Ogni scheda apre la nota da cui viene, con un link `obsidian://open?vault=NOME&file=PERCORSO`: NOME è il nome della cartella del vault, PERCORSO il percorso del file dentro il vault (con le barre `/`, anche su Windows); tutti e due codificati per un indirizzo web (lo spazio diventa `%20`, la barra `%2F`). Esempio: `obsidian://open?vault=Il%20mio%20vault&file=1-Projects%2FCliente%20Rossi%2Fattivita%2F2026-W46.md`.
+6. **I link a Obsidian.** Ogni scheda apre la nota da cui viene, con un link `obsidian://open?vault=NOME&file=PERCORSO`: NOME è il nome della cartella del vault, PERCORSO il percorso del file dentro il vault (con le barre `/`, anche su Windows); tutti e due codificati per un indirizzo web (lo spazio diventa `%20`, la barra `%2F`). Esempio: `obsidian://open?vault=Il%20mio%20vault&file=1-Projects%2FCliente%20Rossi%2Fattivita%2F2026-W11.md`.
 7. **Annuncia e scrivi.** Di' il nome del file e dove lo metti, aspetta il sì, scrivilo.
 8. **Aprila.** Sul Mac: `open "Dashboard - [argomento].html"`; su Windows, in PowerShell: `Invoke-Item "Dashboard - [argomento].html"` (nel terminale Bash: `start "" "Dashboard - [argomento].html"`). Se il comando non parte, di' alla persona dove trovare il file e di aprirlo con un doppio clic. Poi chiedi di cliccare una scheda: deve aprirsi Obsidian sulla nota giusta. Al primo clic il browser chiede se aprire Obsidian: spiega che va consentito. Se Obsidian dice che il vault non c'è, chiedi il nome del vault che vede in Obsidian (in basso a sinistra) e correggi i link.
 9. **Perché funzioni anche domani.** Proponi di aggiungere al `CLAUDE.md` del vault due righe: dove sta la dashboard, quali file legge e che con «aggiorna la dashboard» si rileggono quei file e si riscrive la pagina. Con il sì, aggiungile.

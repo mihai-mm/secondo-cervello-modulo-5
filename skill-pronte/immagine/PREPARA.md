@@ -1,6 +1,5 @@
 ---
 tipo: guida
-aggiornato: 2026-11-12
 ---
 
 # Preparare lo strumento per le immagini
@@ -13,17 +12,16 @@ Si fa una volta sola, in cinque minuti. Serve una **chiave**: una lunga sequenza
 - **Chiedi il permesso prima di ogni comando** che crea cartelle o file, spiegando in una riga cosa fa.
 - **Un passo alla volta.** Dopo ogni passo chiedi cosa vede sullo schermo.
 - **Due tentativi al massimo** per passo. Se non funziona, fermati e dì che si riprende più tardi: il resto del vault funziona anche senza immagini.
-- Se la persona incolla la chiave in chat per errore: dille che ormai è esposta e va disattivata e rifatta (stessa pagina di OpenRouter o OpenAI), e non ripeterla né salvarla da nessuna parte. Se è la chiave della classe, avvisa Mihai subito. Se è la tua, disattivala su OpenRouter (o OpenAI) e creane una nuova.
+- Se la persona incolla la chiave in chat per errore: dille che ormai è esposta e va disattivata e rifatta (stessa pagina di OpenRouter o OpenAI), e non ripeterla né salvarla da nessuna parte.
 - **Non mostrare la chiave a schermo** durante una registrazione o una condivisione dello schermo: ricordalo prima del passo 3.
 - Il file della chiave sta **fuori dal vault**, in una cartella nascosta della cartella personale. Non spostarlo nel vault: il vault diventerà un repository GitHub e la chiave non deve finirci mai.
 
 ## Passo 1 - Quale chiave
 
-Chiedi alla persona se ha già una chiave.
+Chiedi alla persona se ha già una chiave. Se non ce l'ha, ne crea una sua su uno di questi due servizi. Se non vuole crearla, non insistere: la guida «Il tuo stile al lavoro» (Passo 4) ha la strada senza chiave.
 
-- **Chiave della classe**: se Mihai ne ha data una (OpenRouter, con un tetto di spesa), usa quella. Ha una scadenza: se a casa smette di funzionare, usa la tua. Non serve altro.
-- **Chiave propria su OpenRouter** (consigliato): sul sito openrouter.ai si crea l'account, si carica un po' di credito (bastano pochi euro) e dalla voce «Keys» si crea una chiave (**Create Key**). Quando la crea, la persona può mettere un **tetto di spesa** (campo «Credit limit»): conviene, così la chiave non può spendere oltre. La chiave si vede una volta sola: va copiata subito.
-- **Chiave propria su OpenAI**: platform.openai.com, sezione API keys. Funziona lo stesso, con costi simili.
+- **OpenRouter** (consigliato: con una chiave sola si usano modelli diversi): sul sito openrouter.ai si crea l'account, si carica un po' di credito (bastano pochi euro) e dalla voce «Keys» si crea una chiave (**Create Key**). Quando la crea, la persona può mettere un **tetto di spesa** (campo «Credit limit»): conviene, così la chiave non può spendere oltre. La chiave si vede una volta sola: va copiata subito.
+- **OpenAI**: platform.openai.com, sezione API keys. Funziona lo stesso, con costi simili. Il **tetto di spesa** si mette sulla chiave: in API keys si modifica la chiave e, sotto **Monthly spend limit**, si sceglie **Set hard limit**, si scrive l'importo in dollari al mese e si salva con **Save**. Il blocco non è immediato: la spesa può superare di poco l'importo.
 
 La persona fa questi passaggi sul sito da sola: tu la guidi, ma password e pagamenti li inserisce lei.
 
@@ -97,9 +95,10 @@ Guarda l'immagine in `_attachments/immagini/` e mostrala alla persona. Se compar
 | Messaggio | Cosa è successo | Cosa fare |
 |---|---|---|
 | «Non trovo la chiave» | Il file non esiste o la riga è vuota | Torna ai passi 2-4 |
-| Errore 401, chiave non valida | Chiave incollata male (spazio, virgolette, copiata a metà) o disattivata, oppure la chiave della classe è scaduta | La persona rifà la chiave sul sito e la incolla di nuovo nel file |
+| Errore 401, chiave non valida | Chiave incollata male (spazio, virgolette, copiata a metà) oppure disattivata o scaduta | La persona rifà la chiave sul sito e la incolla di nuovo nel file |
+| Errore 429 di OpenAI con «spend_limit_exceeded» | Raggiunto il tetto di spesa del mese | Alzare il tetto sul sito, o aspettare il mese dopo |
 | Errore 402, credito finito | Credito esaurito o tetto di spesa raggiunto | Ricaricare il credito o alzare il tetto sul sito del servizio |
 | «Non riesco a collegarmi a internet» | Rete assente o bloccata | Controllare la connessione e riprovare |
 | Windows: «l'esecuzione di script è disabilitata» | Si è lanciato lo script senza `-ExecutionPolicy Bypass` | Usare il comando completo di questa pagina |
-| Lo stesso errore anche con il comando completo (con `-ExecutionPolicy Bypass`) | È una regola del computer aziendale | È una regola del computer aziendale: non si aggira. Il passo dell'immagine si fa da un computer personale, oppure si salta. |
-| Windows: `curl.exe` non trovato | Windows molto vecchio | Fermarsi: aggiornare Windows non è questione da fare adesso; si usa la strada senza immagini |
+| Lo stesso errore anche con il comando completo (con `-ExecutionPolicy Bypass`) | È una regola del computer aziendale | È una regola del computer aziendale: non si aggira. Il passo dell'immagine si fa da un computer personale o con la strada senza chiave (Passo 4 della guida), oppure si salta. |
+| Windows: `curl.exe` non trovato | Windows molto vecchio | Fermarsi: aggiornare Windows non è questione da fare adesso; si usa la strada senza chiave (Passo 4 della guida) |

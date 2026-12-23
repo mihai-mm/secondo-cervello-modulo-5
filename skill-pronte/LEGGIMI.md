@@ -12,11 +12,11 @@ Qui c'è lo strumento per le immagini che hai visto con Paola: la skill `immagin
 
 ## La chiave
 
-Lo strumento chiama un servizio di immagini su internet con una chiave: in aula quella che ti dà Mihai, a casa anche la tua (OpenRouter, con cui puoi usare modelli diversi, oppure OpenAI). La chiave sta in un file **fuori dal vault** (`.config/immagini/.env` nella tua cartella utente), così non finisce mai nella copia su GitHub. Non scriverla mai in chat: Claude ti apre il file e la incolli tu. Ogni immagine costa pochi centesimi.
+Lo strumento chiama un servizio di immagini su internet con una chiave tua (OpenRouter, con cui puoi usare modelli diversi, oppure OpenAI). Quando la crei, metti un tetto di spesa: così non può spendere oltre. La chiave sta in un file **fuori dal vault** (`.config/immagini/.env` nella tua cartella utente), così non finisce mai nella copia su GitHub. Non scriverla mai in chat: Claude ti apre il file e la incolli tu. Ogni immagine costa pochi centesimi.
 
 ## Come si installa
 
-1. Apri il tuo vault e vai nella cartella `.claude/skills/`. Se non la vedi, è normale: le cartelle che iniziano con un punto sono nascoste. Nel Finder premi Cmd+Maiusc+punto; su Windows, in Esplora file, menu «Visualizza», «Mostra», «Elementi nascosti».
+1. Apri il tuo vault e vai nella cartella `.claude/skills/`. Se non la vedi, è normale: le cartelle che iniziano con un punto sono nascoste. Nel Finder premi Cmd+Maiusc+punto; su Windows di solito si vedono già, se no in Esplora file, menu «Visualizza», «Mostra», «Elementi nascosti».
 2. Copia dentro la cartella `immagine` (tutta). Il risultato deve essere `.claude/skills/immagine/SKILL.md`.
 3. Apri una conversazione nuova nella cartella del vault e scrivi `/`: nel menu deve comparire `immagine`. Se non compare, scrivi `/reload-skills`.
 

@@ -253,7 +253,7 @@ function Spiega-Errore([int]$codice, [string]$resp, [string[]]$salvate) {
     if ($codice -eq 401) {
         Fine "La chiave non è valida (errore 401). Controlla di averla incollata per intero nel file .env, senza spazi né virgolette, e che su $nomeServizio non sia stata disattivata.$gia"
     }
-    if ($codice -eq 402 -or ($codice -eq 429 -and $msg -match '(?i)quota|billing|credit|insufficient')) {
+    if ($codice -eq 402 -or ($codice -eq 429 -and $msg -match '(?i)quota|billing|credit|insufficient|spend')) {
         Fine "Il credito è finito (errore $codice). Su $nomeServizio va ricaricato il credito, oppure il tetto di spesa della chiave è stato raggiunto.$dett$gia"
     }
     if ($codice -eq 404 -or ($codice -eq 400 -and $msg -match '(?i)model' -and $msg -match '(?i)(valid|exist|found|support|access|unknown)')) {

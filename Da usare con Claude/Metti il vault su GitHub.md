@@ -1,27 +1,27 @@
 # Metti il vault su GitHub
 
-Questo è un file guidato: lo dai al tuo Claude e lui ti accompagna, un passo alla volta. In lezione Mihai ti ha fatto vedere GitHub Desktop sul vault di Paola. Qui lo installi e ci metti il tuo vault, così arrivi alla Lezione 5 con lo strumento pronto. È il compito per casa, e non è obbligatorio: se sul tuo computer non puoi installare programmi, o se il tuo vault ha dati che non puoi mettere online, salti e il corso va avanti lo stesso.
+Questo è un file guidato: lo dai al tuo Claude e lui ti accompagna, un passo alla volta. Nel modulo hai visto perché al vault di Paola serve una copia fuori dal computer. Qui installi GitHub Desktop e ci metti il tuo vault, così arrivi al Modulo 6 con lo strumento pronto. Fa parte del compito per casa, e non è obbligatorio: se sul tuo computer non puoi installare programmi, o se il tuo vault ha dati che non puoi mettere online, salti e il corso va avanti lo stesso.
 
 ## In breve, prima di cominciare
 
 Fino a oggi il tuo vault vive in un posto solo: il tuo computer. Se un file viene cambiato per sbaglio, o se il computer non si accende più, quello che c'era prima non c'è più.
 
-In aula l'hai visto succedere a Paola: Luca ha scritto i prezzi vecchi sopra quelli giusti, e lei con due clic è tornata alla versione di prima. Qui fai la stessa cosa con il tuo vault.
+È la storia di Paola: Luca ha scritto i prezzi vecchi sopra quelli giusti, e lei con due clic è tornata alla versione di prima. Qui ti prepari a fare la stessa cosa con il tuo vault.
 
 **Tre parole che incontrerai.** Una **versione** è una fotografia del vault in un momento preciso (GitHub Desktop la chiama *commit*). **Commit** vuol dire: salva la versione sul computer. **Push** vuol dire: mandala su GitHub.
 
 **Se il tuo vault sta già su Google Drive, OneDrive o iCloud.** Hai già una copia online, sempre aggiornata, ed è un'ottima base. Quello che Drive non ti dà è lo storico del vault: tornare a com'era ieri, vedere chi ha cambiato cosa, annullare una modifica. Hai due strade:
 
 - **tieni solo Drive**: se lavori da solo e ti basta la copia online, puoi fermarti qui, senza GitHub;
-- **aggiungi GitHub**: la strada sicura è che il vault esca dalla cartella di Drive, perché i due sistemi aggiornerebbero gli stessi file e possono creare doppioni. Non lo sposti tu: Claude lo copia in una cartella normale, controlla con te che si apra in Obsidian e in Claude, e solo dopo decidi cosa fare dell'originale.
+- **aggiungi GitHub**: la strada sicura è che il vault esca dalla cartella di Drive, perché i due sistemi aggiornerebbero gli stessi file e possono creare doppioni. Claude ti dice dove, tu copi la cartella dal Finder o da Esplora file, controllate insieme che si apra in Obsidian e in Claude, e solo dopo decidi cosa fare dell'originale.
 
-**Passo 1 - Installa GitHub Desktop e accedi.** È un programma gratuito: lo scarichi da desktop.github.com e accedi con il tuo account GitHub.
+**Prima: installa GitHub Desktop e accedi.** È un programma gratuito: lo scarichi da desktop.github.com e accedi con il tuo account GitHub.
 Cosa dovresti vedere: GitHub Desktop aperto e collegato al tuo account.
 
-**Passo 2 - Metti dentro il vault.** Aggiungi la cartella del vault, salvi la prima versione e la pubblichi come privata.
+**Poi: metti dentro il vault.** Aggiungi la cartella del vault, salvi la prima versione e la pubblichi come privata.
 Cosa dovresti vedere: su github.com, fra le tue copie, il vault con l'etichetta «Private».
 
-**Passo 3 - Il gesto di ogni giorno.** Quando finisci di lavorare apri GitHub Desktop: a sinistra vedi i file cambiati. Scrivi due parole su cosa hai fatto, per esempio «Post del lancio e scheda cliente», clicchi **Commit to main** e poi **Push origin**.
+**Ogni giorno: il gesto da ripetere.** Quando finisci di lavorare apri GitHub Desktop: a sinistra vedi i file cambiati. Scrivi due parole su cosa hai fatto, per esempio «Post del lancio e scheda cliente», clicchi **Commit to main** e poi **Push origin**.
 Cosa dovresti vedere: la lista dei cambiamenti vuota. La versione ora è anche su GitHub.
 
 **Quando serve tornare indietro.** Scheda **History**, trovi la versione sbagliata, clic destro, **Revert Changes in Commit**. Non cancella niente: aggiunge una versione nuova che rimette le cose com'erano.
@@ -47,7 +47,7 @@ Tre cose da sapere, e poi si parte.
 
 1. **Un account GitHub gratuito.** Se non ce l'hai, lo crei da github.com/signup (puoi anche scegliere «Continue with Google»). GitHub ti chiede di confermare l'indirizzo email: senza conferma non puoi creare la copia. Ti consiglia anche di attivare la verifica in due passaggi.
 
-2. **Un computer su cui puoi installare programmi.** Se il computer è dell'azienda, chiedi prima a chi se ne occupa: spesso l'installazione è bloccata o serve il suo permesso. Se non puoi, fermati qui. Lo vedrai fare in aula e in registrazione.
+2. **Un computer su cui puoi installare programmi.** Se il computer è dell'azienda, chiedi prima a chi se ne occupa: spesso l'installazione è bloccata o serve il suo permesso. Se non puoi, fermati qui: il corso va avanti lo stesso.
 
 3. **Sapere cosa c'è nel tuo vault.** La copia su GitHub è privata, la vedi solo tu e chi inviti. Ma se nel vault ci sono dati di clienti o riservati, chiedi prima cosa puoi metterci. Se non puoi mettere tutto, nessun problema: una cartella si può lasciare fuori dalla copia (il passo 4 lo fa) e resta solo sul tuo computer.
 
@@ -57,9 +57,9 @@ Molte cartelle sono sincronizzate senza che te ne accorga: su Windows «Document
 
 Il problema, detto in modo onesto: GitHub Desktop tiene le versioni in una cartella nascosta dentro il vault (si chiama `.git`). Anche il servizio di sincronizzazione lavora sugli stessi file, e i due possono pestarsi i piedi: a volte compaiono doppioni (file con «copia in conflitto» o con un numero nel nome) oppure la sincronizzazione rallenta perché ci sono tanti file piccoli. Non è una regola di GitHub, è un'esperienza comune: non succede sempre, ma succede.
 
-Cosa fare, a scelta tua:
+Se lavori da solo e ti basta la copia online, puoi tenere solo Drive e fermarti qui. Se vuoi aggiungere GitHub, scegli tu:
 
-- **La strada più sicura**: il vault va in una cartella che non è sincronizzata. Con il tuo sì, Claude ti guida a copiarlo lì e a riaprirlo in Obsidian e nell'app di Claude. L'originale resta dov'è finché non controlli che la copia funzioni. Non devi spostare nulla da solo.
+- **La strada più sicura**: il vault va in una cartella che non è sincronizzata. Con il tuo sì, Claude ti guida a copiarlo lì e a riaprirlo in Obsidian e nell'app di Claude. L'originale resta dov'è finché non controlli che la copia funzioni. Ti accompagna lui, un passo alla volta.
 - **La strada più veloce**: lasci il vault dov'è e provi. Se compaiono doppioni, o la sincronizzazione si blocca, lo dici a Claude e passi alla strada sicura.
 
 All'inizio Claude ti chiede dove sta il vault e se quella cartella è sincronizzata, e ti dice quale strada gli sembra migliore.
@@ -75,7 +75,7 @@ Non tutto quello che c'è nel vault deve finire su GitHub. Claude prepara un fil
 
 Perché i file pesanti: GitHub ti avvisa quando salvi un file sopra i 50 MiB e rifiuta quelli sopra i 100 MiB. Anche sotto il limite, consiglia di tenere piccola la copia, meglio sotto 1 GB. Un vault di testi pesa pochissimo; un video lo riempie in un attimo. E ogni volta che un file pesante cambia, la copia conserva anche la versione di prima: tutto diventa lento da mandare e da aprire.
 
-**Chiavi e password non vanno mai nel vault.** La chiave per le immagini che hai ricevuto in questa lezione sta già fuori dal vault: lascia che resti lì.
+**Chiavi e password non vanno mai nel vault.** La chiave per le immagini, se l'hai creata, sta già fuori dal vault: lascia che resti lì.
 
 Una cosa importante: l'elenco va preparato prima della prima versione. Un file già salvato in una versione non si toglie aggiungendolo all'elenco dopo.
 
@@ -94,11 +94,11 @@ Claude te li dà uno alla volta. Questa è solo la mappa.
 
 ## Come si usa
 
-1. Questo file deve stare dentro il tuo vault, in `0-Inbox/`. Se hai messo lì l'intera cartella della lezione, è già a posto. **Claude lavora solo dentro il vault.**
+1. Questo file deve stare dentro il tuo vault, in `0-Inbox/`. Se hai messo lì l'intera cartella del modulo, è già a posto. **Claude lavora solo dentro il vault.**
 2. Apri nell'app di Claude una conversazione nuova nella cartella del vault, nella scheda Code.
 3. Scrivi:
 
-> guidami con la guida a GitHub Desktop
+> Leggi «Metti il vault su GitHub» nella cartella del Modulo 5 e guidami.
 
 Da lì in poi Claude ti guida lui. Per installare e per pubblicare i clic li fai tu; Claude ti dice dove cliccare e controlla con te che sia andata bene. Quando vuoi fermarti, basta dire «ci fermiamo qui».
 
@@ -119,7 +119,7 @@ Puoi sempre scrivere a Claude cosa vedi, o mandargli uno screenshot. I problemi 
 
 ## Per chi lavora con altri
 
-La copia può essere condivisa: su github.com, in **Settings** della copia, **Collaborators**, **Add people**, e invii l'invito a un collega (serve il suo nome su GitHub o la sua email). Così potete lavorare sugli stessi file e ognuno vede le versioni dell'altro. Non è il compito di oggi: lo fai solo se ti serve, e non prima di aver deciso con il tuo team cosa mettere nella copia.
+La copia può essere condivisa: su github.com, in **Settings** della copia, **Collaborators**, **Add people**, e invii l'invito a un collega (serve il suo nome su GitHub o la sua email). Così potete lavorare sugli stessi file e ognuno vede le versioni dell'altro. Non fa parte del compito: lo fai solo se ti serve, e non prima di aver deciso con il tuo team cosa mettere nella copia.
 
 ---
 
@@ -146,7 +146,7 @@ Si aggiungono a quelle del `CLAUDE.md` del vault; se qualcosa è in conflitto, v
 5. **Mai credenziali in chat.** La password di GitHub e il codice di verifica si scrivono solo nella pagina di GitHub nel browser. Se la persona li scrive a te, dille di cambiarli e non ripeterli.
 6. **Non pubblicare e non salvare al posto suo.** Pubblicare la copia, salvare una versione e mandarla su GitHub sono clic della persona. Tu controlli prima: casella **Keep this code private** spuntata, elenco dei file da salvare.
 7. **Spiega ogni termine** la prima volta: repository (la cartella con le sue versioni), commit (una versione salvata), push (mandare su GitHub), pull (prendere da GitHub), storico.
-8. **Non inventare i nomi dei pulsanti.** Quelli di questa guida vengono dalla documentazione ufficiale di GitHub Desktop (versione Windows e Mac). Se sullo schermo la persona vede altro, chiedi uno screenshot e ragionate su quello. Se qualcosa non è in questa guida, dillo.
+8. **Non inventare i nomi dei pulsanti.** Quelli di questa guida vengono quasi tutti dalla documentazione ufficiale di GitHub Desktop (versione Windows e Mac). Se sullo schermo la persona vede altro, chiedi uno screenshot e ragionate su quello. Se qualcosa non è in questa guida, dillo.
 9. **Intoppi.** Chiedi cosa vede, poi spiega: cosa è successo, perché, l'unica cosa da fare adesso e la strada alternativa. Se un'azione viene bloccata, non insistere con lo stesso comando.
 10. **Lascia questo file al suo posto**, e non toccare `.gitignore` o altri file senza il sì.
 
@@ -155,7 +155,7 @@ Si aggiungono a quelle del `CLAUDE.md` del vault; se qualcosa è in conflitto, v
 All'avvio:
 
 1. Di' in quale cartella stai lavorando e controlla che sia il vault (contiene `LEGGIMI.md` e le cartelle da `0-Inbox` a `4-Archives`). Se non lo è, fermati.
-2. Trova la cartella della lezione in `0-Inbox/` (contiene `Da usare con Claude/` con `gitignore-per-il-vault.txt`) e di' come si chiama.
+2. Trova la cartella del modulo in `0-Inbox/` (contiene `Da usare con Claude/` con `gitignore-per-il-vault.txt`) e di' come si chiama.
 3. Leggi il registro in fondo. Se ci sono passi già fatti, **riparti dal primo non spuntato**, senza rifare domande già fatte. Se l'ultima voce dice «in corso», riparti da lì.
 4. Mostra il percorso in una riga per passo (la mappa «I passi, in breve»), poi annuncia il passo: cosa fate, perché serve, cosa ci sarà alla fine.
 
@@ -176,7 +176,7 @@ Cosa fai, una domanda alla volta:
 1. **Account.** Chiedi se ha già un account GitHub. Se no, la persona lo crea da github.com/signup (anche con «Continue with Google») e conferma l'email; ricordale che GitHub consiglia la verifica in due passaggi. Un account gratuito basta: le copie private sono incluse.
 2. **Computer.** Chiedi se il computer è suo o dell'azienda e se può installare programmi. Se dell'azienda: deve chiedere prima a chi se ne occupa. Se non può installare, segna l'intera guida «saltato: computer aziendale» e fermati.
 3. **Dove sta il vault.** Guarda il percorso della cartella in cui lavori. Se contiene `iCloud`, `Mobile Documents`, `OneDrive`, `Google Drive` o `CloudStorage`, è sincronizzato. Se non lo vedi dal percorso, chiedi: «Il tuo Desktop o Documenti sono sincronizzati con iCloud, OneDrive o Google Drive?». Su Windows «Documenti» e «Desktop» sono spesso dentro OneDrive.
-4. **Se è sincronizzato.** Spiega in tre righe il rischio (la sezione «Se il tuo vault sta in iCloud Drive, OneDrive o Google Drive» in cima) e proponi le due strade. Di' quale ti sembra migliore: la strada sicura se il vault è grande o la persona lo usa da più dispositivi, quella veloce se è piccolo e prova solo. **Non spostare il vault tu e non obbligarla.** Se sceglie di spostarlo, con il suo sì:
+4. **Se è sincronizzato.** Spiega in tre righe il rischio (la sezione «Se il tuo vault sta in iCloud Drive, OneDrive o Google Drive» in cima) e chiedi prima se le basta tenere solo Drive: in quel caso segna la guida «saltato: tiene solo Drive» e fermati. Se vuole GitHub, proponi le due strade. Di' quale ti sembra migliore: la strada sicura se il vault è grande o la persona lo usa da più dispositivi, quella veloce se è piccolo e prova solo. **Non spostare il vault tu e non obbligarla.** Se sceglie di spostarlo, con il suo sì:
    - le dici dove (una cartella locale, per esempio `Documenti` solo se non è sincronizzata: fallo verificare);
    - copia la cartella con lei (Finder o Esplora file), l'originale non si tocca;
    - riaprite il vault copiato in Obsidian (**Open folder as vault**) e l'app di Claude;
@@ -211,7 +211,7 @@ Cosa fai:
 
 **Verifica**: chiedi lo screenshot o una descrizione della finestra.
 
-**Se non funziona**: due tentativi al massimo. Se il file non si apre o l'installazione si blocca, chiedi il messaggio esatto. Dopo due tentativi falliti, segna il passo «saltato» e di' che la persona può guardare il metodo in aula o nella registrazione.
+**Se non funziona**: due tentativi al massimo. Se il file non si apre o l'installazione si blocca, chiedi il messaggio esatto. Dopo due tentativi falliti, segna il passo «saltato» e di' che ci può riprovare un altro giorno, o chiedere nella community AlchemIA su Skool.
 
 - [ ] Passo 2 fatto
 
@@ -232,7 +232,7 @@ Cosa fai:
 
 **Verifica**: chiedi quale nome vede in **Accounts**.
 
-**Se non funziona**: se il browser non si apre o non torna a GitHub Desktop, chiudi GitHub Desktop, riaprilo e ripeti. La password si scrive solo nel browser. Due tentativi, poi «saltato» e un messaggio a Mihai.
+**Se non funziona**: se il browser non si apre o non torna a GitHub Desktop, chiudi GitHub Desktop, riaprilo e ripeti. La password si scrive solo nel browser. Due tentativi, poi «saltato»: ci si riprova un altro giorno, o si chiede nella community AlchemIA su Skool.
 
 - [ ] Passo 3 fatto
 
@@ -246,7 +246,7 @@ Cosa fai:
 2. Leggi `gitignore-per-il-vault.txt` nella cartella `Da usare con Claude/`. Controlla se nella cartella principale del vault esiste già `.gitignore`: se sì, leggilo e aggiungi solo le righe che mancano.
 3. Prepara la proposta: l'elenco di partenza, più (a) le cartelle riservate del passo 1, (b) i singoli file pesanti del passo 1 che non sono già coperti dalle estensioni (per nome), (c) niente `.pdf` tolto senza il suo sì: se ha PDF piccoli che vuole tenere, togli la riga `*.pdf`.
 4. Mostrala e chiedi il sì: quale file, dove (la cartella principale del vault, accanto a `LEGGIMI.md`), con quali righe. Con il sì, scrivi `.gitignore`.
-5. Rileggi e di' come verificare: su Windows la cartella nascosta si mostra da **Visualizza**, **Mostra**, **Elementi nascosti**; su Mac, Cmd + Maiusc + `.` nel Finder. In Obsidian i file con il punto iniziale non si vedono: è normale.
+5. Rileggi e di' come verificare: su Windows di solito il file si vede già (se no: **Visualizza**, **Mostra**, **Elementi nascosti**); su Mac, Cmd + Maiusc + `.` nel Finder. In Obsidian i file con il punto iniziale non si vedono: è normale.
 6. Ricorda: quello che esclude non finisce nemmeno nelle versioni, quindi resta solo sul suo computer. Se vuole una copia, la tiene a parte.
 
 **Output atteso**: `.gitignore` nella cartella principale del vault, con l'elenco concordato.
@@ -265,7 +265,7 @@ Cosa fai:
 
 1. **Windows**: menu **File**, **Add local repository**. **Mac**: menu **File**, **Add Local Repository**.
 2. Nella finestra, clic su **Choose...** e scegli la cartella principale del vault (quella con dentro `LEGGIMI.md`). Poi **Add repository** (Windows) o **Add Repository** (Mac).
-3. **Prima di crearla**: cerca cartelle `.git` dentro il vault, fuori da quella principale (per esempio una cartella di lezione scaricata con git). Se ce ne sono, spiega che GitHub Desktop non salverebbe quei file e, con il sì, togli solo la cartella `.git` interna.
+3. **Prima di crearla**: cerca cartelle `.git` dentro il vault, fuori da quella principale (per esempio la cartella di un modulo scaricata con git). Se ce ne sono, spiega che GitHub Desktop non salverebbe quei file e, con il sì, togli solo la cartella `.git` interna.
 4. **Se compare un avviso** che dice che la cartella non è un repository (cioè non ha ancora le sue versioni), clicca sul link **create a repository**. Nella finestra che si apre, il percorso della cartella non cambia. Lascia come sono Name e Description; lascia vuoto **Initialize this repository with a README**; lascia **Git ignore** su **None** (il tuo elenco c'è già) e **License** su **None**. Poi **Create repository**.
 5. Se la cartella è già un repository, la finestra si chiude e il vault compare in alto a sinistra, accanto a **Current repository**. Non crearne un'altra.
 6. Guarda la scheda **Changes** a sinistra: elenca tutti i file da salvare nella prima versione. Il numero accanto a **Changes** è quanti sono.
@@ -338,7 +338,7 @@ Cosa fai:
 
 **Output atteso**: la persona ha visto lo storico e ha annullato una modifica con **Revert Changes in Commit**.
 
-**Verifica**: la nota è tornata com'era e in **History** ci sono tre versioni: la prima, la modifica sbagliata e l'annullamento.
+**Verifica**: la nota è tornata com'era e in **History** le due versioni più recenti sono l'annullamento e, sotto, la modifica sbagliata.
 
 **Se non funziona**: se **Revert** dice che ci sono conflitti, fermati: non si risolve a caso. Chiedi lo screenshot e ragionate su quale riga tenere.
 
@@ -348,14 +348,10 @@ Cosa fai:
 
 ## Alla fine
 
-Quando i passi sono fatti (o segnati «saltato» con un motivo), riassumi in tre righe: cosa c'è adesso (programma installato, copia privata, cosa è fuori dalla copia), come si fa ogni giorno (Changes, Summary, Commit to main, Push origin), come si torna indietro (History, Revert Changes in Commit). Ricorda che nella Lezione 5 lo strumento servirà per conservare le copie e recuperare le versioni, e che chi non ha potuto installarlo non perde nulla: lo ha visto in aula.
+Quando i passi sono fatti (o segnati «saltato» con un motivo), riassumi in tre righe: cosa c'è adesso (programma installato, copia privata, cosa è fuori dalla copia), come si fa ogni giorno (Changes, Summary, Commit to main, Push origin), come si torna indietro (History, Revert Changes in Commit). Ricorda che nel Modulo 6 lo strumento servirà di nuovo, e che chi non ha potuto installarlo può andare avanti lo stesso.
 
 ## Registro
 
 Claude aggiunge qui una riga per ogni sessione, la più recente in cima: data, passo raggiunto, cosa serve per riprendere (per esempio «passo 4: elenco concordato, manca da scrivere»).
 
 - -
-
----
-
-*Per gli autori: pagine ufficiali consultate il 12/11/2026 (docs.github.com): installazione di GitHub Desktop; accesso a GitHub da GitHub Desktop; aggiungere un repository dal computer; creare il primo repository con GitHub Desktop (comprese Publish e View on GitHub); commit e revisione delle modifiche, con Discard Changes; storico del ramo; annullare un commit (Undo); ripristinare un commit (Revert); opzioni per gestire i commit; sincronizzare il ramo (Fetch, Pull, Push); informazioni sui file grandi (50 MiB, 100 MiB, 1 GB); creare un account; invitare collaboratori; cambiare la visibilità. Non confermati dalla documentazione: il link «create a repository» nell'avviso, il comportamento di sincronizzazione con le cartelle in cloud, il ripristino di un singolo file da Desktop.*

@@ -26,12 +26,12 @@ Questo controllo è l'unica eccezione alla regola di non leggere file fuori dal 
 
 Se risponde `1` la chiave c'è. Se risponde `0` (o il file non esiste), leggi `PREPARA.md` (nella stessa cartella di questo file) e guida la persona, un passo alla volta. **La chiave non si legge, non si scrive e non si incolla mai in chat.**
 
-## Il metodo (quello della lezione)
+## Il metodo (quello del modulo)
 
 1. **Descrivi cosa si deve vedere**, per quale contenuto e con quale stile. Una scena precisa batte un aggettivo: «lattina nella neve, colline al tramonto, luce calda, formato verticale per LinkedIn». Se la persona è vaga, falle una domanda sola su ciò che manca (di solito: dove verrà usata, che atmosfera).
 2. **Dai un riferimento.** Se la persona ha una foto del prodotto, del luogo o del suo stile, passala: l'immagine nuova parte da lì e il prodotto resta riconoscibile. Formati accettati: JPG, PNG o WEBP. Una foto .heic dell'iPhone si converte prima (sul Mac: `sips -s format jpeg foto.heic --out foto.jpg`; su Windows: si salva come JPG dall'app Foto). Nel testo della richiesta dì sempre che ruolo ha ogni riferimento, per esempio «l'immagine di riferimento è la lattina: deve restare identica».
 3. **Chiedi più varianti** (tre sono un buon numero) e guardale tutte.
-4. **Scegli e chiedi una modifica precisa.** Parti dalla variante scelta, passala come riferimento e cambia una cosa sola: «più neve, meno cielo». Non rigenerare da zero ciò che va già bene. Nella richiesta al modello scrivi la modifica in modo concreto, con le proporzioni: «il cielo occupa solo la striscia in alto, circa un quinto dell'immagine; tutto il resto è neve». Con una richiesta vaga il modello restituisce un'immagine quasi uguale (prova del 12/11).
+4. **Scegli e chiedi una modifica precisa.** Parti dalla variante scelta, passala come riferimento e cambia una cosa sola: «più neve, meno cielo». Non rigenerare da zero ciò che va già bene. Nella richiesta al modello scrivi la modifica in modo concreto, con le proporzioni: «il cielo occupa solo la striscia in alto, circa un quinto dell'immagine; tutto il resto è neve». Con una richiesta vaga il modello restituisce un'immagine quasi uguale.
 
 ## Il pittore e il tipografo
 
